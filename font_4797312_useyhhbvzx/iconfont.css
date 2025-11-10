@@ -1,0 +1,79 @@
+@font-face {
+  font-family: "iconfont"; /* Project id 4797312 */
+  src: url('iconfont.woff2?t=1735557029160') format('woff2'),
+       url('iconfont.woff?t=1735557029160') format('woff'),
+       url('iconfont.ttf?t=1735557029160') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-charulianjie:before {
+  content: "\ec7f";
+}
+
+.icon-yuwolianxi:before {
+  content: "\e608";
+}
+
+.icon-yinlebofang:before {
+  content: "\e628";
+}
+
+.icon-kaishibofang:before {
+  content: "\e75a";
+}
+
+.icon-wangpan:before {
+  content: "\e6d6";
+}
+
+.icon-CSDN_VIP:before {
+  content: "\e862";
+}
+
+.icon-coursera:before {
+  content: "\e60f";
+}
+
+.icon-github:before {
+  content: "\e732";
+}
+
+.icon-zhinan:before {
+  content: "\e667";
+}
+
+.icon-openai:before {
+  content: "\e64b";
+}
+
+.icon-aliyun:before {
+  content: "\e7ca";
+}
+
+.icon-vuejs:before {
+  content: "\ec2c";
+}
+
+.icon-youxiang:before {
+  content: "\e626";
+}
+
+.icon-87:before {
+  content: "\e677";
+}
+
+.icon-QQyinle:before {
+  content: "\e603";
+}
+
+.icon-bzhan:before {
+  content: "\e60b";
+}
+

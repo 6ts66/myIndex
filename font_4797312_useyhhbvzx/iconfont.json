@@ -1,0 +1,121 @@
+{
+  "id": "4797312",
+  "name": "个人主页",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "6337456",
+      "name": "插入链接",
+      "font_class": "charulianjie",
+      "unicode": "ec7f",
+      "unicode_decimal": 60543
+    },
+    {
+      "icon_id": "9526763",
+      "name": "与我联系",
+      "font_class": "yuwolianxi",
+      "unicode": "e608",
+      "unicode_decimal": 58888
+    },
+    {
+      "icon_id": "32101505",
+      "name": "音乐播放",
+      "font_class": "yinlebofang",
+      "unicode": "e628",
+      "unicode_decimal": 58920
+    },
+    {
+      "icon_id": "14956602",
+      "name": "开始播放",
+      "font_class": "kaishibofang",
+      "unicode": "e75a",
+      "unicode_decimal": 59226
+    },
+    {
+      "icon_id": "18735872",
+      "name": "网盘",
+      "font_class": "wangpan",
+      "unicode": "e6d6",
+      "unicode_decimal": 59094
+    },
+    {
+      "icon_id": "2866683",
+      "name": "CSDN_VIP",
+      "font_class": "CSDN_VIP",
+      "unicode": "e862",
+      "unicode_decimal": 59490
+    },
+    {
+      "icon_id": "2319527",
+      "name": "coursera",
+      "font_class": "coursera",
+      "unicode": "e60f",
+      "unicode_decimal": 58895
+    },
+    {
+      "icon_id": "7239764",
+      "name": "github",
+      "font_class": "github",
+      "unicode": "e732",
+      "unicode_decimal": 59186
+    },
+    {
+      "icon_id": "8605747",
+      "name": "指南",
+      "font_class": "zhinan",
+      "unicode": "e667",
+      "unicode_decimal": 58983
+    },
+    {
+      "icon_id": "24347450",
+      "name": "openai",
+      "font_class": "openai",
+      "unicode": "e64b",
+      "unicode_decimal": 58955
+    },
+    {
+      "icon_id": "26254461",
+      "name": "阿里云",
+      "font_class": "aliyun",
+      "unicode": "e7ca",
+      "unicode_decimal": 59338
+    },
+    {
+      "icon_id": "27365352",
+      "name": "vuejs",
+      "font_class": "vuejs",
+      "unicode": "ec2c",
+      "unicode_decimal": 60460
+    },
+    {
+      "icon_id": "1929164",
+      "name": "邮箱",
+      "font_class": "youxiang",
+      "unicode": "e626",
+      "unicode_decimal": 58918
+    },
+    {
+      "icon_id": "55531",
+      "name": "QQ",
+      "font_class": "87",
+      "unicode": "e677",
+      "unicode_decimal": 58999
+    },
+    {
+      "icon_id": "29437576",
+      "name": "QQ音乐",
+      "font_class": "QQyinle",
+      "unicode": "e603",
+      "unicode_decimal": 58883
+    },
+    {
+      "icon_id": "35395619",
+      "name": "b站",
+      "font_class": "bzhan",
+      "unicode": "e60b",
+      "unicode_decimal": 58891
+    }
+  ]
+}
